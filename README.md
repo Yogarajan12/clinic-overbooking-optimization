@@ -17,6 +17,8 @@ The answer to the first question is yes, substantially, under one particular
 set of cost assumptions. The answer to the second is more interesting, and
 less comfortable, than the headline suggests.
 
+At its core, this is a **decision-focused machine learning** problem: a no-show prediction is valuable only insofar as acting on it improves the allocation of limited clinical capacity without imposing unacceptable waiting and congestion on patients. The study links patient-level attendance modeling, probability calibration, explainability, stochastic optimization, and policy-level fairness evaluation in a single framework. Rather than treating AUROC as the final objective, it evaluates how predicted risks influence booking decisions under explicit cost and service-level assumptions, and investigates how sensitive those decisions are to model error and the distribution of overflow across patient groups. This is relevant to trustworthy clinical decision support because both predictive reliability and the consequences of deploying a policy must be evaluated; the reported operational outcomes are simulations, not measurements of a deployed clinic system.
+
 ---
 
 ## Results at a glance
